@@ -3,6 +3,7 @@ import { guideContent as aviatorVsCashOrCrash } from "./aviator-vs-cash-or-crash
 import { guideContent as aviatorVsChickenRoad } from "./aviator-vs-chicken-road";
 import { guideContent as aviatorVsLimbo } from "./aviator-vs-limbo";
 import { guideContent as aviatorVsBaccarat } from "./aviator-vs-baccarat";
+import { guideContent as aviatorVsBitstarzCrash } from "./aviator-vs-bitstarz-crash";
 // Static import map for all guide content - needed for Next.js SSG
 import { guideContent as aviatorVsDice } from "./aviator-vs-dice";
 import { guideContent as aviatorVsBlackjack } from "./aviator-vs-blackjack";
@@ -50,6 +51,7 @@ export interface GuideContent {
 
 export const guideContentMap: Record<string, GuideContent> = {
   "aviator-vs-baccarat": aviatorVsBaccarat,
+  "aviator-vs-bitstarz-crash": aviatorVsBitstarzCrash,
   "aviator-vs-cash-or-crash": aviatorVsCashOrCrash,
   "aviator-vs-crazy-time": aviatorVsCrazyTime,
   "aviator-vs-chicken-road": aviatorVsChickenRoad,

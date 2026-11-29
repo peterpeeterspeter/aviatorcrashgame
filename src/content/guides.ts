@@ -38,6 +38,18 @@ export const guides: GuideSummary[] = [
   "heroImage": "/images/guides/aviator-vs-baccarat-hero.png",
 },
 {
+  "slug": "aviator-vs-bitstarz-crash",
+  "title": "Aviator vs BitStarz Crash: Is Aviator Available at BitStarz?",
+  "description": "Aviator is a SPRIBE game and BitStarz does not carry it. Compare SPRIBE Aviator with BitStarz Originals Crash: RTP, limits, controls and which fits you.",
+  "category": "casinos",
+  "readingTime": "14 min",
+  "excerpt": "Aviator is a SPRIBE game and BitStarz does not carry it. Compare SPRIBE Aviator with BitStarz Originals Crash: RTP, limits, controls and which fits you.",
+  "keywords": ["aviator vs bitstarz crash", "bitstarz aviator", "bitstarz originals crash", "SPRIBE Aviator", "crash game RTP"],
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "heroImage": "/images/guides/aviator-vs-bitstarz-crash-hero.png",
+},
+{
   "slug": "aviator-vs-crazy-time",
   "title": "Aviator vs Crazy Time: Casino Games, RTP & Bonuses (2026)",
   "description": "Compare Aviator and Crazy Time casino games: cashout, live game show bonuses, published RTP, payout examples and choosing an eligible online casino.",
