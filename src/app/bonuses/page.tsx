@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { casinos } from "@/content/casinos";
 import { affiliateHref } from "@/lib/affiliate-links";
+import { MelbetOffer } from "@/components/melbet-offer";
 import {
   constructMetadata,
   faqSchema,
@@ -231,6 +232,8 @@ export default function BonusesPage() {
               </div>
             ))}
           </div>
+
+          <MelbetOffer />
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
             Bonus terms change. Always confirm the current offer and wagering

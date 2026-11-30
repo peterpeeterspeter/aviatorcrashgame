@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { casinos } from "@/content/casinos";
 import { affiliateHref } from "@/lib/affiliate-links";
+import { MelbetOffer } from "@/components/melbet-offer";
 import {
   constructMetadata,
   faqSchema,
@@ -284,6 +285,8 @@ export default function AviatorAppPage() {
               </div>
             ))}
           </div>
+
+          <MelbetOffer />
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
             Always confirm the casino is legal in your region before depositing.

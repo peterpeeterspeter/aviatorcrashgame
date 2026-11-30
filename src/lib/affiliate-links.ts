@@ -5,7 +5,18 @@ export const AFFILIATE_LINKS: Record<string, string> = {
   mirax: "https://mirax.partners/p4fp2iusj",
   trustdice: "https://trustdice.win/?ref=u_peterp",
   betfury: "https://betfury.bet/df1865703",
-  "1xpartners": "https://reffpa.com/L?tag=d_4381452m_97c_&site=4381452&ad=97",
+  "1xpartners": "https://1xaff.top/L?tag=d_6343102m_72675c_&site=6343102&ad=72675",
+  melbet: "https://refpa3665.com/L?tag=d_6343109m_18757c_&site=6343109&ad=18757&r=registration",
+  "melbet-app": "https://refpa3665.com/L?tag=d_6343109m_18775c_&site=6343109&ad=18775",
+};
+
+export const MELBET_PROMOTION = {
+  id: "13510848",
+  website: "aviatorcrashgame.com",
+  campaign: "default",
+  currency: "USD",
+  btag: "d_6343109m_45415c_PETERMEL",
+  code: "PETERMEL",
 };
 
 export function getAffiliateUrl(slug: string): string | null {
