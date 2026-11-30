@@ -436,6 +436,14 @@ export default async function CasinoReviewPage({
               >
                 Compare All Casinos
               </Link>
+              {casino.slug === "bitstarz" && (
+                <Link
+                  href="/guides/aviator-vs-bitstarz-crash"
+                  className="inline-flex items-center justify-center rounded-xl border border-border bg-card px-6 py-3.5 font-semibold transition-colors hover:border-primary/50"
+                >
+                  Aviator vs BitStarz Crash
+                </Link>
+              )}
             </div>
           </div>
         </div>

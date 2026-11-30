@@ -60,7 +60,7 @@ const faqs = [
   {
     question: "Which casino is best for Aviator?",
     answer:
-      "Cybet offers the best overall experience for Aviator players, with crash games contributing 100% toward bonus wagering and instant crypto payouts. BitStarz is the most trusted option with fast withdrawals, though crash games there contribute only 5% toward wagering.",
+      "Cybet offers the best overall experience for Aviator players, with instant crypto payouts and a strong crash-game fit. BitStarz is the most trusted option for fast withdrawals, but note the developer: BitStarz does not host SPRIBE's Aviator, it runs its own BitStarz Originals Crash, and reported terms give non-slot games about 5% wagering contribution. If you specifically want the original SPRIBE Aviator, choose an operator that carries SPRIBE content.",
   },
   {
     question: "Can I play Aviator for free?",

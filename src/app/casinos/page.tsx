@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { casinos } from "@/content/casinos";
 import { CasinoCard } from "@/components/casino-card";
+import { MelbetOffer } from "@/components/melbet-offer";
 import {
   constructMetadata,
   faqSchema,
@@ -39,7 +40,7 @@ const ratingCriteria = [
     number: "04",
     title: "Game Variety & Aviator Quality",
     description:
-      "We confirm the casino lists SPRIBE's Aviator, not just a lookalike crash title, and look at the surrounding lobby, features and mobile access so you are not stuck with a thin selection.",
+      "We check whether the casino lists SPRIBE's Aviator or a lookalike crash title, and say which one it is. Where a casino runs its own crash game instead of SPRIBE's, we name the developer rather than blur the two, and we look at the surrounding lobby, features and mobile access so you are not stuck with a thin selection.",
   },
 ];
 
@@ -107,7 +108,7 @@ export default function CasinosHubPage() {
           </nav>
 
           <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-medium text-primary">
-            Updated October 2026
+            Updated November 2026
           </span>
 
           <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl">
@@ -115,9 +116,11 @@ export default function CasinosHubPage() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-            We compared the leading casinos that offer SPRIBE Aviator and
-            ranked them on bonus value, payment options, and how well each one
-            fits different players. These are the {casinos.length} that made the
+            We compared the leading casinos for Aviator players and ranked them
+            on bonus value, payment options, and how well each one fits
+            different players. Where a casino hosts SPRIBE&apos;s Aviator we say
+            so, and where it runs its own crash game instead we name the
+            developer rather than blur the two. These are the {casinos.length} that made the
             list. We may earn a commission through affiliate links.
           </p>
 
@@ -151,12 +154,16 @@ export default function CasinosHubPage() {
               ))}
           </div>
 
+          <MelbetOffer />
+
           <p className="mx-auto mt-8 max-w-3xl text-center text-sm text-muted-foreground">
-            Sources and dates: 7Bit's bonus terms were re-verified on its own
-            site on 29 October 2026, and BetFury's terms on 28 September 2026.
-            BitStarz, Mirax, TrustDice and Cybet figures come from dated
+            Sources and dates: BitStarz&apos;s homepage was re-checked on 30
+            November 2026 (welcome package, game count and its own Crash title
+            confirmed); 7Bit&apos;s bonus terms were re-verified on its own
+            site on 29 October 2026, and BetFury&apos;s terms on 28 September 2026.
+            Mirax, TrustDice and Cybet figures come from dated
             third-party reviews (June-October 2026) because those operator
-            pages blocked automated checks today. We did not deposit, play or
+            pages blocked automated checks. We did not deposit, play or
             withdraw funds. Always confirm the current offer and terms on the
             casino site. 18+ | Gamble responsibly.
           </p>
