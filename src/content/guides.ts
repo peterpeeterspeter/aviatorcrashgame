@@ -26,6 +26,20 @@ export const guides: GuideSummary[] = [
   heroImage: "/images/guides/aviator-vs-cash-or-crash-hero.png",
 },
 {
+  slug: "aviator-vs-jetx",
+  title: "Aviator vs JetX at 7BitCasino: Playability and Specs Compared",
+  description:
+    "Aviator vs JetX compared at 7BitCasino: developer, RTP, volatility, stake range and which crash game actually loads. Listing is not the same as playable.",
+  category: "casinos",
+  readingTime: "13 min",
+  excerpt:
+    "Aviator is a Spribe game and JetX is SmartSoft. At 7Bit both are listed, but only one opened without a region gate. Compare the specs and the availability that decides the choice.",
+  keywords: ["aviator vs jetx", "jetx vs aviator", "aviator jetx 7bit", "crash games compared", "Spaceman by Pragmatic Play"],
+  datePublished: "2026-12-02",
+  dateModified: "2026-12-02",
+  heroImage: "/images/guides/aviator-vs-jetx-hero.png",
+},
+{
   "slug": "aviator-vs-baccarat",
   "title": "Aviator vs baccarat: casino games, payouts and which fits you",
   "description": "Compare Aviator and baccarat rules, cashout, Banker and Player payouts, house edge and bonus checks. Choose the game format that suits how you want to play.",
