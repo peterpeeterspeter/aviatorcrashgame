@@ -1,13 +1,16 @@
 import { redirect } from "next/navigation";
-import { getAffiliateUrl } from "@/lib/affiliate-links";
+import { getAffiliateUrlForPage } from "@/lib/affiliate-links";
 
 export default async function GoRedirect({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ src?: string | string[] }>;
 }) {
   const { slug } = await params;
-  const url = getAffiliateUrl(slug);
+  const { src } = await searchParams;
+  const url = getAffiliateUrlForPage(slug, Array.isArray(src) ? src[0] : src);
 
   if (!url) {
     redirect("/casinos");

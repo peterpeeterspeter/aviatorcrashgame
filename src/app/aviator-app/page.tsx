@@ -286,7 +286,7 @@ export default function AviatorAppPage() {
             ))}
           </div>
 
-          <MelbetOffer />
+          <MelbetOffer page="aviatorapp" />
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
             Always confirm the casino is legal in your region before depositing.
