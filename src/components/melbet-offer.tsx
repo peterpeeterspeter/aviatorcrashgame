@@ -1,6 +1,6 @@
-import { affiliateHref, MELBET_PROMOTION } from "@/lib/affiliate-links";
+import { affiliateHref, MELBET_PROMOTION, type MelbetPage } from "@/lib/affiliate-links";
 
-export function MelbetOffer() {
+export function MelbetOffer({ page }: { page: MelbetPage }) {
   return (
     <section
       aria-labelledby="melbet-offer-title"
@@ -21,14 +21,14 @@ export function MelbetOffer() {
       </p>
       <div className="mt-5 flex flex-col gap-3 sm:flex-row">
         <a
-          href={affiliateHref("melbet")}
+          href={affiliateHref("melbet", page)}
           rel="sponsored nofollow"
           className="inline-flex items-center justify-center rounded-xl bg-primary px-6 py-3.5 font-semibold text-primary-foreground"
         >
           Register at Melbet
         </a>
         <a
-          href={affiliateHref("melbet-app")}
+          href={affiliateHref("melbet-app", page)}
           rel="sponsored nofollow"
           className="inline-flex items-center justify-center rounded-xl border border-border px-6 py-3.5 font-semibold"
         >

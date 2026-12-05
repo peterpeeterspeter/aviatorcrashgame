@@ -154,7 +154,7 @@ export default function CasinosHubPage() {
               ))}
           </div>
 
-          <MelbetOffer />
+          <MelbetOffer page="casinos" />
 
           <p className="mx-auto mt-8 max-w-3xl text-center text-sm text-muted-foreground">
             Sources and dates: BitStarz&apos;s homepage was re-checked on 30

@@ -233,7 +233,7 @@ export default function BonusesPage() {
             ))}
           </div>
 
-          <MelbetOffer />
+          <MelbetOffer page="bonuses" />
 
           <p className="mt-8 text-center text-sm text-muted-foreground">
             Bonus terms change. Always confirm the current offer and wagering

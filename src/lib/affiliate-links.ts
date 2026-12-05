@@ -10,6 +10,38 @@ export const AFFILIATE_LINKS: Record<string, string> = {
   "melbet-app": "https://refpa3665.com/L?tag=d_6343109m_18775c_&site=6343109&ad=18775",
 };
 
+// Melbet links generated in the Melbet partner portal with a SubID per page
+// (5 Dec 2026). The SubID is appended to the tag, so Melbet reports
+// registrations and deposits per page.
+export type MelbetPage = "casinos" | "bonuses" | "aviatorapp";
+
+const MELBET_BASE_REG = "https://refpa3665.com/L?tag=d_6343109m_18757c_";
+const MELBET_BASE_APP = "https://refpa3665.com/L?tag=d_6343109m_18775c_";
+
+export const MELBET_SUBID_LINKS: Record<string, Record<MelbetPage, string>> = {
+  melbet: {
+    casinos: `${MELBET_BASE_REG}casinos&site=6343109&ad=18757&r=registration`,
+    bonuses: `${MELBET_BASE_REG}bonuses&site=6343109&ad=18757&r=registration`,
+    aviatorapp: `${MELBET_BASE_REG}aviatorapp&site=6343109&ad=18757&r=registration`,
+  },
+  "melbet-app": {
+    casinos: `${MELBET_BASE_APP}casinos&site=6343109&ad=18775`,
+    bonuses: `${MELBET_BASE_APP}bonuses&site=6343109&ad=18775`,
+    aviatorapp: `${MELBET_BASE_APP}aviatorapp&site=6343109&ad=18775`,
+  },
+};
+
+export function getAffiliateUrlForPage(
+  slug: string,
+  page: string | undefined,
+): string | null {
+  const perPage = MELBET_SUBID_LINKS[slug];
+  if (perPage && page && page in perPage) {
+    return perPage[page as MelbetPage];
+  }
+  return getAffiliateUrl(slug);
+}
+
 export const MELBET_PROMOTION = {
   id: "13510848",
   website: "aviatorcrashgame.com",
@@ -23,6 +55,6 @@ export function getAffiliateUrl(slug: string): string | null {
   return AFFILIATE_LINKS[slug] ?? null;
 }
 
-export function affiliateHref(slug: string): string {
-  return `/go/${slug}`;
+export function affiliateHref(slug: string, page?: MelbetPage): string {
+  return page ? `/go/${slug}?src=${page}` : `/go/${slug}`;
 }
