@@ -25,7 +25,6 @@ import { guideContent as aviatorGlossary } from "./aviator-glossary";
 import { guideContent as aviatorDualBetStrategy } from "./aviator-dual-bet-strategy";
 import { guideContent as aviatorVsJetxVsSpaceman } from "./aviator-vs-jetx-vs-spaceman";
 import { guideContent as aviatorBonusWagering } from "./aviator-bonus-wagering";
-import { guideContent as bestAviatorCasinos } from "./best-aviator-casinos";
 import { guideContent as aviatorAutoCashoutGuide } from "./aviator-auto-cashout-guide";
 import { guideContent as aviatorPaymentsDepositsWithdrawals } from "./aviator-payments-deposits-withdrawals";
 import { guideContent as aviatorVsLuckyJetVsCrashX } from "./aviator-vs-lucky-jet-vs-crash-x";
@@ -78,7 +77,6 @@ export const guideContentMap: Record<string, GuideContent> = {
   "aviator-dual-bet-strategy": aviatorDualBetStrategy,
   "aviator-vs-jetx-vs-spaceman": aviatorVsJetxVsSpaceman,
   "aviator-bonus-wagering": aviatorBonusWagering,
-  "best-aviator-casinos": bestAviatorCasinos,
   "aviator-auto-cashout-guide": aviatorAutoCashoutGuide,
   "aviator-payments-deposits-withdrawals": aviatorPaymentsDepositsWithdrawals,
   "aviator-vs-lucky-jet-vs-crash-x": aviatorVsLuckyJetVsCrashX,

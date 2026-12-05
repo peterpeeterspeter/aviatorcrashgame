@@ -424,20 +424,6 @@ export const guides: GuideSummary[] = [
     keywords: ["aviator bonus wagering requirements", "aviator casino bonuses", "bonus contribution", "deposit bonus", "Aviator bonus eligibility"],
   },
   {
-    slug: "best-aviator-casinos",
-    title: "Best Aviator Casinos 2026: Verified Listings, Bonuses and Terms",
-    description:
-      "Compare Aviator casinos using verified SPRIBE listings, bonus terms and payment rules. See where BetFury and 7Bit fit, plus the limits and unknowns that matter.",
-    category: "casinos",
-    readingTime: "15 min",
-    excerpt:
-      "BetFury and 7Bit both publicly list SPRIBE Aviator. Compare their documented payment and welcome-bonus conditions, with a conditional shortlist instead of invented testing scores.",
-    keywords: ["best aviator casinos", "aviator casinos 2026", "aviator casino sites", "where to play aviator"],
-    datePublished: "2026-07-07",
-    dateModified: "2026-09-28",
-    heroImage: "/images/guides/best-aviator-casinos/hero.png",
-  },
-  {
     slug: "aviator-auto-cashout-guide",
     title: "Aviator Auto Cashout: Setup, Targets and Payout Examples",
     description:

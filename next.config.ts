@@ -15,6 +15,8 @@ const WP_REDIRECTS: Record<string, string> = {
   "/aviator-legit-safety-guide-2025": "/guides/aviator-provably-fair",
   "/aviator-casino-bonuses": "/casinos",
   "/best-aviator-casinos-2026": "/casinos",
+  // Merged into /casinos (Dec 2026): one page for the "best aviator casinos" query
+  "/guides/best-aviator-casinos": "/casinos",
   "/aviator-vs-jetx-vs-spaceman-crash-games-compared": "/guides/aviator-vs-jetx-vs-spaceman",
   "/play-aviator-real-money-deposits-withdrawals": "/guides/aviator-bankroll-management",
   "/aviator-game-rtp-house-edge": "/guides/aviator-rtp-house-edge",
