@@ -432,7 +432,7 @@ export default function HowToPlayPage() {
               Compare Aviator Casinos
             </Link>
             <Link
-              href="/guides/best-aviator-casinos"
+              href="/casinos"
               className="inline-flex items-center justify-center rounded-xl border border-border bg-card px-6 py-3.5 font-semibold transition-colors hover:border-primary/50"
             >
               How to Choose a Casino

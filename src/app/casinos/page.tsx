@@ -4,6 +4,7 @@ import Image from "next/image";
 import { casinos } from "@/content/casinos";
 import { CasinoCard } from "@/components/casino-card";
 import { MelbetOffer } from "@/components/melbet-offer";
+import { guideContent as comparison } from "@/content/casinos-comparison";
 import {
   constructMetadata,
   faqSchema,
@@ -11,9 +12,9 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Best Aviator Casinos in 2026 - Compared and Ranked",
+  title: "Best Aviator Casinos 2026: Compared, With Verified Terms and Bonuses",
   description:
-    "Compare the leading casinos that offer SPRIBE Aviator: advertised bonuses, payment options, and what each casino is best for. Clear recommendations, no paid placements.",
+    "Compare the leading casinos that offer SPRIBE Aviator: advertised bonuses, payment options, and what each casino is best for. We may earn a commission through affiliate links.",
   path: "/casinos",
 });
 
@@ -44,7 +45,7 @@ const ratingCriteria = [
   },
 ];
 
-const casinoFaqs = [
+const baseFaqs = [
   {
     question: "How do you rank these Aviator casinos?",
     answer:
@@ -54,16 +55,6 @@ const casinoFaqs = [
     question: "Are these casinos safe and legal to play at?",
     answer:
       "Casinos on this list publish offshore licenses, usually Curacao eGaming; Cybet operates under an Anjouan (Comoros) license, a weaker protection tier, which its review notes. Legality in your country depends on local law, and some operators restrict specific markets. Check both before signing up, and only gamble with money you can afford to lose.",
-  },
-  {
-    question: "Which casino pays out the fastest?",
-    answer:
-      "Crypto is the fastest advertised payout option at every casino here; several advertise near-instant processing. Actual times depend on the operator's review process, your verification status and the network, so treat advertised speeds as best-case, and use crypto rather than fiat if speed matters to you.",
-  },
-  {
-    question: "Can I use my welcome bonus to play Aviator?",
-    answer:
-      "That depends on the specific offer. Crash games like Aviator are often excluded from wagering or count at a reduced rate: 7Bit's published terms, for example, give video slots full contribution and all other games 5% without naming Aviator (verified 29 October 2026). Check the contribution for the exact game before opting in, or ask support and keep the answer.",
   },
   {
     question: "Do I need crypto to play at these casinos?",
@@ -76,6 +67,8 @@ const casinoFaqs = [
       "We earn affiliate commissions when you sign up and play at a casino through our links, at no extra cost to you. That is how this site funds itself. The ranking order follows the four criteria on this page, and the disclosure applies to every casino link you see.",
   },
 ];
+
+const casinoFaqs = [...baseFaqs, ...comparison.faqs];
 
 export default function CasinosHubPage() {
   const breadcrumb = breadcrumbSchema([
@@ -108,7 +101,7 @@ export default function CasinosHubPage() {
           </nav>
 
           <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-medium text-primary">
-            Updated November 2026
+            Updated December 2026
           </span>
 
           <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl">
@@ -167,6 +160,31 @@ export default function CasinosHubPage() {
             withdraw funds. Always confirm the current offer and terms on the
             casino site. 18+ | Gamble responsibly.
           </p>
+        </div>
+      </section>
+
+      {/* In-depth comparison (merged from /guides/best-aviator-casinos) */}
+      <section className="border-b border-border py-16 lg:py-24">
+        <div className="mx-auto flex max-w-3xl flex-col gap-10 px-4 sm:px-6">
+          {comparison.sections.map((section, i) => (
+            <div key={i}>
+              <h2 className="text-2xl font-bold tracking-tight md:text-3xl">
+                {section.heading}
+              </h2>
+              <div className="mt-4 space-y-4">
+                {section.paragraphs.map((para, j) => {
+                  const Tag = /^\s*<(?:figure|div|table)\b/.test(para) ? "div" : "p";
+                  return (
+                    <Tag
+                      key={j}
+                      className="text-lg leading-relaxed text-muted-foreground [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:border-border [&_td]:p-3 [&_th]:border [&_th]:border-border [&_th]:p-3 [&_th]:text-left [&_figcaption]:mt-2 [&_figcaption]:text-sm [&_a]:underline"
+                      dangerouslySetInnerHTML={{ __html: para }}
+                    />
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
