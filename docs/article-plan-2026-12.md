@@ -38,14 +38,22 @@ Order is by expected effect on affiliate clicks. All links go through /go/[slug]
 
 1. Make /casinos the page that answers "aviator casinos" and "best aviator casinos".
    - Rewrite title and meta description around those two queries and the 2026 date; keep verified-date labels on every offer.
-   - Decide with Peter whether /guides/best-aviator-casinos is merged into /casinos (301) or differentiated, because both target the same query.
+   - /guides/best-aviator-casinos is merged into /casinos (decided, see below).
 2. Add a short, honest "where to play" block to the three pages ChatGPT readers land on: provably-fair, predictor-apps-truth, patterns-explained. One paragraph linking to the operator comparison with the per-page SubID link, no promises about winnings. The shared template already has a next-steps box to /casinos; the block adds context-specific text.
 3. Operator pages for the brand queries, written from verified facts only: 1xBet (aviator in 1xbet, 1xbet review), Mirax, BitStarz (exists as a comparison, check it ranks for "aviator bitstarz"). Each states what is confirmed, with date and source.
 4. Support pages for small queries: bonus terms and wagering (extend aviator-bonus-wagering), how to play (consolidate /how-to-play and /guides/how-to-play-aviator, same overlap issue as in step 1), 2x probability (keep the "hypothetical odds" label).
 5. Measurement. GA4 has 0 key events. Mark the outbound /go/ click as a key event first; without it none of the above can be judged. Check again after 28 days with the same two reports.
 
-## Open questions for Peter
+## Decisions (Peter, 5 Dec 2026)
 
-- Target audience and jurisdiction. Clicks come from India, South Africa, Brazil and Canada, impressions mostly from the United States. Which markets, because that decides which operators and bonuses can be shown.
-- Merge or differentiate /casinos and /guides/best-aviator-casinos.
+- Target market: United States.
+- Merge /casinos and /guides/best-aviator-casinos. /casinos stays as the single page (it holds the impressions and the links). The guide's content moves into /casinos, /guides/best-aviator-casinos redirects to it (308), internal links point to /casinos and the guide leaves the sitemap. Prepared in a separate PR for review.
+
+## Still open
+
+- The existing guide text says the comparison does not recommend these operators to readers in the US. With the US as target market that sentence and the operator choice need a decision before more US-facing promotion. Both operators are offshore crypto casinos, so check the legal position for US readers before widening the plan.
 - Is the 540 Direct sessions a known source (test traffic, redirect, app)?
+
+## Superseded question (answered)
+
+- Target market and merge decision: answered above.
