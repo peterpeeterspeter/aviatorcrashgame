@@ -150,7 +150,7 @@ export default function CasinosHubPage() {
             {[...casinos]
               .sort((a, b) => a.rank - b.rank)
               .map((casino) => (
-                <CasinoCard key={casino.slug} casino={casino} />
+                <CasinoCard key={casino.slug} casino={casino} page="casinos" />
               ))}
           </div>
 

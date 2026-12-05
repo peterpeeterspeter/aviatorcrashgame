@@ -277,7 +277,7 @@ export default function AviatorAppPage() {
                   </p>
                 </div>
                 <Link
-                  href={affiliateHref(casino.affiliateSlug)}
+                  href={affiliateHref(casino.affiliateSlug, "aviatorapp")}
                   className="inline-flex shrink-0 items-center justify-center rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.02] active:scale-[0.98]"
                 >
                   Play on Mobile
