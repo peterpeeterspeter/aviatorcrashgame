@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = constructMetadata({
   title: "Best Aviator Casinos 2026: Compared, With Verified Terms and Bonuses",
   description:
-    "Compare the leading casinos that offer SPRIBE Aviator: advertised bonuses, payment options, and what each casino is best for. Clear recommendations, no paid placements.",
+    "Compare the leading casinos that offer SPRIBE Aviator: advertised bonuses, payment options, and what each casino is best for. We may earn a commission through affiliate links.",
   path: "/casinos",
 });
 
