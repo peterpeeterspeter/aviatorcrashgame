@@ -14,6 +14,7 @@ import {
 } from "@/lib/seo";
 import { guideContentMap, type GuideContent } from "@/content/guide-content";
 import { isNonPromotionalGuide, safetyGuideLinks } from "@/lib/editorial-policy";
+import { WherePlay } from "@/components/where-to-play";
 
 type Params = { slug: string };
 
@@ -224,6 +225,8 @@ export default async function GuideDetailPage({
                 </div>
               </div>
             )}
+
+            {!nonPromotional && !["aviator-legal-countries", "aviator-netherlands-belgium-guide"].includes(slug) && <WherePlay page={`guide-${slug}`} />}
 
             {/* Next steps CTA */}
             {!nonPromotional && <div className="rounded-2xl border border-border bg-card p-6">

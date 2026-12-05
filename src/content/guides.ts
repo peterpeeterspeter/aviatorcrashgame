@@ -601,6 +601,30 @@ export const guides: GuideSummary[] = [
     dateModified: "2026-12-05",
     heroImage: "/images/guides/aviator-bankroll-how-long-will-it-last-hero.png",
   },
+  {
+    slug: "aviator-at-melbet",
+    title: "Aviator at Melbet: What We Could Verify (December 2026)",
+    description: "Aviator at Melbet: who runs it, which countries are forbidden, how to register with promo code PETERMEL, and what we could not confirm. Checked 5 December 2026.",
+    category: "casinos",
+    readingTime: "5 min",
+    excerpt: "Melbet's own terms, the forbidden-country list, the promo code and what other reviewers report about Aviator, with the gaps stated.",
+    keywords: ["aviator melbet", "melbet aviator", "melbet promo code", "melbet aviator review"],
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    heroImage: "/images/guides/aviator-at-melbet-hero.png",
+  },
+  {
+    slug: "aviator-at-1xbet",
+    title: "Aviator at 1xBet: What We Could Verify (December 2026)",
+    description: "Aviator at 1xBet: who runs it, which countries are forbidden, minimum deposit, and what we could not confirm. Checked 5 December 2026.",
+    category: "casinos",
+    readingTime: "5 min",
+    excerpt: "1xBet's operator and licence as reported, the forbidden-country list, the advertised $1 minimum deposit and the gaps in what we could confirm.",
+    keywords: ["aviator in 1xbet", "1xbet aviator", "1xbet aviator review", "1xbet aviator demo"],
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    heroImage: "/images/guides/aviator-at-1xbet-hero.png",
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideSummary | undefined {
