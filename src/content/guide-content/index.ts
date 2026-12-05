@@ -1,3 +1,5 @@
+import { guideContent as aviatorAtMelbet } from "./aviator-at-melbet";
+import { guideContent as aviatorAt1xbet } from "./aviator-at-1xbet";
 import { guideContent as aviator2xProbability } from "./aviator-2x-probability";
 import { guideContent as aviatorBankrollHowLong } from "./aviator-bankroll-how-long-will-it-last";
 import { guideContent as aviatorVsCrazyTime } from "./aviator-vs-crazy-time";
@@ -71,6 +73,8 @@ export const guideContentMap: Record<string, GuideContent> = {
   "aviator-patterns-explained": aviatorPatternsExplained,
   "aviator-multiplier-guide": aviatorMultiplierGuide,
   "aviator-2x-probability": aviator2xProbability,
+  "aviator-at-melbet": aviatorAtMelbet,
+  "aviator-at-1xbet": aviatorAt1xbet,
   "aviator-bankroll-how-long-will-it-last": aviatorBankrollHowLong,
   "aviator-signals-explained": aviatorSignalsExplained,
   "aviator-provably-fair": aviatorProvablyFair,
