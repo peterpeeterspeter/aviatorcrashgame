@@ -216,15 +216,15 @@ export const casinos: Casino[] = [
       "Published 1x ordinary turnover on crypto deposits (terms, 28 Sep 2026)",
     ],
     cons: [
-      "Published terms restrict the Netherlands, Belgium, UK, US and other markets",
+      "Published terms list restricted countries; check the list before registering",
       "Withdrawal security reviews can take seven days or longer (published terms)",
     ],
     aviatorNotes:
-      "BetFury lists SPRIBE's Aviator in its public catalog and layers a documented BFG token system on top: every bet earns tokens, and staking them pays a share of the platform's daily revenue. Its published terms apply 1x ordinary turnover to crypto deposits. Important: its terms expressly restrict the Netherlands, Belgium, the UK and the US, so it is only an option where both local law and the operator permit it.",
+      "BetFury lists SPRIBE's Aviator in its public catalog and layers a documented BFG token system on top: every bet earns tokens, and staking them pays a share of the platform's daily revenue. Its published terms apply 1x ordinary turnover to crypto deposits. Check its published terms for the list of restricted countries before registering.",
     wageringContribution:
       "Welcome FAQ documents 40x for eligible Slots/Live games; Aviator contribution not confirmed",
     review:
-      "BetFury is a crypto-native casino built around its BFG token economy: every bet, including Aviator rounds, earns tokens that can be staked for a share of daily platform revenue (documented in its public terms, 28 September 2026). Its terms also state 1x ordinary turnover on crypto deposits, lower than several competitors. The trade-offs are equally documented: withdrawal security reviews can run seven days or longer, and the terms expressly restrict the Netherlands, Belgium, the UK and the US among other markets. Only consider it where you are permitted to play.",
+      "BetFury is a crypto-native casino built around its BFG token economy: every bet, including Aviator rounds, earns tokens that can be staked for a share of daily platform revenue (documented in its public terms, 28 September 2026). Its terms also state 1x ordinary turnover on crypto deposits, lower than several competitors. The trade-offs are equally documented: withdrawal security reviews can run seven days or longer, and the terms list restricted countries that you should check before registering. Only consider it where you are permitted to play.",
     paymentMethods: ["Bitcoin", "Ethereum", "USDT", "TRON", "BNB", "Litecoin"],
     established: "2020",
     games: "6,000+",

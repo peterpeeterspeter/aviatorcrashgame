@@ -4,7 +4,7 @@ export const guideContent = {
       "heading": "Aviator vs Limbo: the practical difference",
       "paragraphs": [
         "Choose Aviator if you want to watch a shared crash-game round and decide when to cash out. Choose Limbo if you prefer setting a target multiplier before placing the bet, then letting the result settle against that target. Aviator leaves a decision open during the flight; the documented Limbo format commits your payout target beforehand. Neither is a reliable source of income.",
-        "This comparison is for adults of the applicable legal gambling age. BetFury's terms restrict residents of many jurisdictions, including the Netherlands, Belgium, United Kingdom and United States. Its affiliate option below is not a recommendation for those markets. Elsewhere, you must independently establish local legality and operator eligibility; absence from these examples is not permission.",
+        "This comparison is for adults of the applicable legal gambling age. Check the operator's current list of restricted countries before registering. Elsewhere, you must independently establish local legality and operator eligibility; absence from these examples is not permission.",
         "We compare SPRIBE Aviator with <a href=\"https://betfury.bet/df1865703\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">BetFury</a> Original Limbo, rather than assign every game called Limbo the same rules. BetFury is a conditional option for inspecting that Limbo implementation. We have not established that it carries SPRIBE Aviator, so this is not a claim that you can play both there. <strong>Affiliate disclosure:</strong> We may earn a commission through our operator links.",
         "<figure><img src=\"/images/aviator-vs-limbo-hero.png\" alt=\"Conceptual comparison of an Aviator cashout decision and a Limbo preset multiplier target\" loading=\"eager\" /><figcaption>Editorial illustration of cashout and preset-target choices, not a game screenshot.</figcaption></figure>"
       ]
@@ -124,7 +124,7 @@ export const guideContent = {
     },
     {
       "question": "Can I play both Aviator and Limbo at BetFury?",
-      "answer": "Our saved evidence establishes a substantive BetFury Original Limbo page, but not a verified SPRIBE Aviator listing. That does not prove Aviator is unavailable; it means we cannot promise the pair. BetFury's terms also restrict many markets, including the Netherlands, Belgium, United Kingdom and United States. Eligibility elsewhere requires separate checks."
+      "answer": "Our saved evidence establishes a substantive BetFury Original Limbo page, but not a verified SPRIBE Aviator listing. That does not prove Aviator is unavailable; it means we cannot promise the pair. Check the operator's current list of restricted countries before registering. Eligibility elsewhere requires separate checks."
     }
   ]
 };

@@ -577,6 +577,30 @@ export const guides: GuideSummary[] = [
     datePublished: "2026-09-11",
     heroImage: "/images/guides/aviator-tournaments/hero.jpg",
   },
+  {
+    slug: "aviator-2x-probability",
+    title: "Aviator 2x Probability: How Often Does a Round Reach 2x?",
+    description: "The chance of a 2x in Aviator is about 48.5%. See where the number comes from, how long miss streaks last, and what it means for your stake.",
+    category: "strategy",
+    readingTime: "6 min",
+    excerpt: "About one round in two reaches 2x. Here is the math behind that number, how often you should expect streaks of misses, and why a streak never makes a hit more likely.",
+    keywords: ["aviator 2x probability", "aviator 2x chance", "aviator odds", "aviator multiplier probability"],
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    heroImage: "/images/guides/aviator-2x-probability-hero.png",
+  },
+  {
+    slug: "aviator-bankroll-how-long-will-it-last",
+    title: "How Long Will $100 Last in Aviator? A Simulation",
+    description: "We simulated 100,000 sessions to show how long a $100 bankroll lasts in Aviator at different stakes and cashout targets, using the published 97% RTP.",
+    category: "strategy",
+    readingTime: "6 min",
+    excerpt: "The cost of Aviator is 3% of what you stake. How long $100 lasts depends almost entirely on your stake size. Simulation results for $1, $2, $5 and $10 stakes.",
+    keywords: ["aviator bankroll", "how long will my bankroll last aviator", "aviator stake size", "aviator simulation"],
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    heroImage: "/images/guides/aviator-bankroll-how-long-will-it-last-hero.png",
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideSummary | undefined {
