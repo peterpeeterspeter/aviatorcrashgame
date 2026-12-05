@@ -19,6 +19,7 @@ export type SubIdPage = "casinos" | "bonuses" | "aviatorapp";
 export type MelbetPage = SubIdPage; // backwards-compatible alias
 
 const MELBET_BASE_REG = "https://refpa3665.com/L?tag=d_6343109m_18757c_";
+const XPARTNERS_BASE = "https://1xaff.top/L?tag=d_6343102m_72675c_";
 const MELBET_BASE_APP = "https://refpa3665.com/L?tag=d_6343109m_18775c_";
 
 export const SUBID_LINKS: Record<string, Record<SubIdPage, string>> = {
@@ -36,6 +37,12 @@ export const SUBID_LINKS: Record<string, Record<SubIdPage, string>> = {
     casinos: "https://betfury.bet/dqyriko9n",
     bonuses: "https://betfury.bet/dx2oeukdd",
     aviatorapp: "https://betfury.bet/djdcid4yd",
+  },
+  // 1xPartners: SubID appended to the tag (partner portal, site 6343102).
+  "1xpartners": {
+    casinos: `${XPARTNERS_BASE}casinos&site=6343102&ad=72675`,
+    bonuses: `${XPARTNERS_BASE}bonuses&site=6343102&ad=72675`,
+    aviatorapp: `${XPARTNERS_BASE}aviatorapp&site=6343102&ad=72675`,
   },
 };
 // Old name kept for the pull request that introduced per-page links.

@@ -84,3 +84,24 @@ test("affiliateHref adds the src parameter only when a page is given", () => {
   assert.equal(affiliate.affiliateHref("betfury", "casinos"), "/go/betfury?src=casinos");
   assert.equal(affiliate.affiliateHref("betfury"), "/go/betfury");
 });
+
+const xpartnersBase = "https://1xaff.top/L?tag=d_6343102m_72675c_";
+for (const page of ["casinos", "bonuses", "aviatorapp"]) {
+  test(`1xpartners ${page} appends its SubID to the tag`, () => {
+    assert.equal(
+      affiliate.getAffiliateUrlForPage("1xpartners", page),
+      `${xpartnersBase}${page}&site=6343102&ad=72675`,
+    );
+  });
+}
+
+test("1xpartners without a known page falls back to the default link", () => {
+  assert.equal(
+    affiliate.getAffiliateUrlForPage("1xpartners", undefined),
+    `${xpartnersBase}&site=6343102&ad=72675`,
+  );
+  assert.equal(
+    affiliate.getAffiliateUrlForPage("1xpartners", "homepage"),
+    `${xpartnersBase}&site=6343102&ad=72675`,
+  );
+});
