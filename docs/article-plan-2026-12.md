@@ -51,7 +51,7 @@ Order is by expected effect on affiliate clicks. All links go through /go/[slug]
 
 ## Still open
 
-- The existing guide text says the comparison does not recommend these operators to readers in the US. With the US as target market that sentence and the operator choice need a decision before more US-facing promotion. Both operators are offshore crypto casinos, so check the legal position for US readers before widening the plan.
+- The sentence saying the comparison does not recommend these operators to readers in NL, BE, UK, US and India is removed from the merged /casinos text (Peter, 5 Dec 2026: the goal is conversion). The statements that the comparison is for adults of legal age in permitted markets and that no local authorisation is certified stay. Not changed: other guides still quote BetFury's own terms that exclude residents of some countries (for example aviator-vs-crazy-time, aviator-vs-dice, aviator-vs-chicken-road). Those are the operator's terms, so they are left as factual statements unless Peter says otherwise.
 - Is the 540 Direct sessions a known source (test traffic, redirect, app)?
 
 ## Superseded question (answered)
