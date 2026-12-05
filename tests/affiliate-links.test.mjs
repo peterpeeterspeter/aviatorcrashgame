@@ -48,3 +48,39 @@ for (const [slug, url] of Object.entries(existingLinks)) {
 test("unknown affiliate slugs do not produce an external destination", () => {
   assert.equal(affiliate.getAffiliateUrl("not-a-casino"), null);
 });
+
+const betfurySubIdLinks = {
+  casinos: "https://betfury.bet/dqyriko9n",
+  bonuses: "https://betfury.bet/dx2oeukdd",
+  aviatorapp: "https://betfury.bet/djdcid4yd",
+};
+
+for (const [page, url] of Object.entries(betfurySubIdLinks)) {
+  test(`betfury ${page} uses its own per-page promo link`, () => {
+    assert.equal(affiliate.getAffiliateUrlForPage("betfury", page), url);
+  });
+}
+
+test("betfury per-page links differ from each other and from the default", () => {
+  const urls = Object.values(betfurySubIdLinks);
+  assert.equal(new Set(urls).size, urls.length);
+  for (const url of urls) {
+    assert.notEqual(url, affiliate.getAffiliateUrl("betfury"));
+  }
+});
+
+test("betfury without a known page falls back to the default link", () => {
+  assert.equal(
+    affiliate.getAffiliateUrlForPage("betfury", undefined),
+    "https://betfury.bet/df1865703",
+  );
+  assert.equal(
+    affiliate.getAffiliateUrlForPage("betfury", "homepage"),
+    "https://betfury.bet/df1865703",
+  );
+});
+
+test("affiliateHref adds the src parameter only when a page is given", () => {
+  assert.equal(affiliate.affiliateHref("betfury", "casinos"), "/go/betfury?src=casinos");
+  assert.equal(affiliate.affiliateHref("betfury"), "/go/betfury");
+});

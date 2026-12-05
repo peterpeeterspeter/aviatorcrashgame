@@ -3,9 +3,15 @@ import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react";
 import { motion } from "motion/react";
 import type { Casino } from "@/content/casinos";
-import { affiliateHref } from "@/lib/affiliate-links";
+import { affiliateHref, type SubIdPage } from "@/lib/affiliate-links";
 
-export function CasinoCard({ casino }: { casino: Casino }) {
+export function CasinoCard({
+  casino,
+  page,
+}: {
+  casino: Casino;
+  page?: SubIdPage;
+}) {
   return (
     <motion.div
       whileHover={{ y: -4 }}
@@ -59,7 +65,7 @@ export function CasinoCard({ casino }: { casino: Casino }) {
         {/* CTAs */}
         <div className="mt-auto flex flex-col gap-2 pt-2">
           <Link
-            href={affiliateHref(casino.affiliateSlug)}
+            href={affiliateHref(casino.affiliateSlug, page)}
             className="flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition-transform group-hover:scale-[1.02] active:scale-[0.98]"
           >
             Play at {casino.name}
