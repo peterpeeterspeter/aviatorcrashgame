@@ -57,7 +57,7 @@ export const guideContent = {
       "heading": "Choosing an operator: one documented catalog option",
       "paragraphs": [
         "Choose the operator after checking your location, account eligibility and the exact title/provider—not just an airplane icon or a similar crash-game name. For this review, BetFury's public Aviator-by-SPRIBE game route was accessible and identified the title/provider. The affiliate destination was also observed separately. These are catalog and landing-page observations, not proof that a particular reader can register or launch the game.",
-        "There is an important drawback: BetFury's captured <a href=\"https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">terms and conditions</a> expressly restrict Belgium, the Netherlands, the United Kingdom and the United States, among other jurisdictions. We do not recommend this option to readers in those markets. Absence from a list is not positive permission: local law and the operator's remaining conditions still apply. Do not use a VPN or another account to bypass restrictions.",
+        "Check <a href=\"https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">terms and conditions</a> for the current list of restricted countries before registering. Absence from a list is not positive permission: local law and the operator's remaining conditions still apply. Do not use a VPN or another account to bypass restrictions.",
         "For adults in a locally legal, operator-permitted market, <a href=\"https://betfury.bet/df1865703\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">check BetFury's current Aviator listing and terms</a> if a documented SPRIBE catalog entry is your priority. The evidence supports considering it, not declaring it the best casino or the fastest payer. We did not independently verify its licensing status, personalized stake limits, funded game launch or payout processing time.",
         "Affiliate disclosure: we may earn commission through the BetFury links in this guide. That does not establish eligibility or change the cashout calculation. Our <a href=\"/guides/aviator-legal-countries\">country and operator checks</a> explain what to verify before moving from a public game listing to a real-money account.",
         "Want a wider view than one documented option? Our <a href=\"/casinos\">casino comparison</a> lines up the leading operators that list SPRIBE's Aviator, with their advertised bonuses, payment options and who each one suits best. Check any operator's current terms and your own eligibility before signing up."
@@ -103,8 +103,8 @@ export const guideContent = {
       "answer": "No. Cashout settles a game bet inside the operator account. A withdrawal is a separate cashier process, potentially subject to identity, payment and bonus conditions. A successful game cashout is not proof that a wallet transfer has completed."
     },
     {
-      "question": "Is BetFury an option for readers in Belgium or the Netherlands?",
-      "answer": "Not under the captured terms, which expressly restrict both countries, as well as the United Kingdom and United States among other jurisdictions. The public Aviator catalog entry does not override those restrictions. Readers elsewhere still need local-law and operator-permission checks; omission from the list is not a verified eligibility decision."
+      "question": "Does BetFury accept players from every country?",
+      "answer": "No. Check the operator's current list of restricted countries before registering. The public Aviator catalog entry does not override those restrictions. Readers elsewhere still need local-law and operator-permission checks; omission from the list is not a verified eligibility decision."
     }
   ]
 };
