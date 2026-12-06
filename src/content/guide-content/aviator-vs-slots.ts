@@ -50,7 +50,7 @@ export const guideContent = {
     {
       "heading": "A catalog option for comparing both formats",
       "paragraphs": [
-        "The operator's <a href=\"https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">country and account terms, sections 3.1, 3.3 and 3.18</a> exclude resident accounts in the Netherlands, Belgium, United Kingdom and United States, among many other jurisdictions. They also restrict use where the activity is prohibited. Absence from that non-exhaustive list is not approval. No country is positively recommended here.",
+        "Check <a href=\"https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">country and account terms, sections 3.1, 3.3 and 3.18</a> for the current list of restricted countries before registering. They also restrict use where the activity is prohibited. Absence from that non-exhaustive list is not approval. No country is positively recommended here.",
         "If you are over 18, meet the applicable legal gambling age and have independently established eligibility, <a href=\"https://betfury.bet/df1865703\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">BetFury</a> is one catalog option to inspect. Its public <a href=\"https://betfury.com/casino/games/aviator-by-spribe\" target=\"_blank\" rel=\"noopener noreferrer\">Aviator by Spribe page</a> and <a href=\"https://betfury.com/casino/games/gates-of-olympus-by-pragmatic-play\" target=\"_blank\" rel=\"noopener noreferrer\">Gates of Olympus by Pragmatic Play page</a> identify both named games. That is a concrete reason to shortlist it for this comparison; Starburst availability there was not verified.",
         "The affiliate destination returned substantive generic operator landing content during the public-document review. It was not a direct game launch or a personalized offer, and some dynamic widgets remained unresolved. The separate catalog pages support the game identities; the landing page alone does not.",
         "There is a documentation drawback. The terms identify Universe B Games B.V. and a Curaçao licence, while the game-page footer uses N.V., a different address and Certificate of Operation wording pending completion of a licence application. We have not independently checked a regulator register or resolved that discrepancy. Treat this as a catalog shortlist, not an independently licensed or launch-tested recommendation."
@@ -109,7 +109,7 @@ export const guideContent = {
     },
     {
       "question": "Does the BetFury listing mean I can play?",
-      "answer": "No. A public listing establishes catalog identity, not local permission, account eligibility or a successful launch. Its restrictions explicitly include the Netherlands, Belgium, UK and US, among others. Omission of another country is not approval, and this review independently certifies no licence or market access."
+      "answer": "No. A public listing establishes catalog identity, not local permission, account eligibility or a successful launch. Check the operator's current list of restricted countries before registering. Omission of another country is not approval, and this review independently certifies no licence or market access."
     }
   ]
 };

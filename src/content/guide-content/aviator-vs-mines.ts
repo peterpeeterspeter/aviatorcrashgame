@@ -6,7 +6,7 @@ export const guideContent = {
       "paragraphs": [
         "Aviator suits someone who likes a shared round and a live cashout decision. Mines suits someone who prefers revealing tiles, then deciding whether to take the return or try another reveal. Both put an exit decision in your hands, but only Aviator makes you follow a rising multiplier while the round moves on.",
         "The return comparison depends on which Mines you mean. <strong>SPRIBE advertises 97% RTP for both Aviator and its own Mines.</strong> BetFury Originals Mines is a separate game advertised at 99.02%. That difference is worth checking; it does not make every game called Mines the better-value choice. If you are still learning the plane game, our <a href=\"/guides/how-to-play-aviator\">Aviator rules guide</a> covers the starting point.",
-        "Affiliate disclosure: we may earn a commission through the two BetFury links below. This article is for legal-age adults in eligible markets, not readers in Belgium, the Netherlands, the UK, the US or India. Other restrictions apply. We have not established permission to gamble in any particular country.",
+        "Affiliate disclosure: we may earn a commission through the two BetFury links below. Other restrictions apply. We have not established permission to gamble in any particular country.",
         "<figure><img src=\"/images/guides/aviator-vs-mines/hero.png\" width=\"1536\" height=\"1024\" alt=\"Conceptual red plane and a field of teal tiles representing two different game decisions\" style=\"width:100%;height:auto;border-radius:12px\"/><figcaption>Generated editorial illustration of the two formats, not a screenshot of either game.</figcaption></figure>"
       ]
     },
