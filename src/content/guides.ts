@@ -313,12 +313,14 @@ export const guides: GuideSummary[] = [
     slug: "aviator-multiplier-guide",
     title: "Aviator Multipliers Explained: Your Odds at Every Level",
     description:
-      "What are the actual odds of hitting 2x, 5x, 10x, or 100x in Aviator? We break down the multiplier distribution and show you the math behind the game.",
+      "Aviator multiplier odds from the published 97% RTP: 2x is 48.5%, 10x is 9.7%, 100x about 1 in 103. See every target, the wait for a hit and why all targets share a 3% edge.",
     category: "strategy",
-    readingTime: "6 min",
+    readingTime: "8 min",
     excerpt:
-      "The chance of hitting 2x in Aviator is about 49%. For 10x, it drops to under 5%. Understanding these probabilities is the foundation of any sound strategy.",
-    keywords: ["aviator multiplier", "aviator odds", "crash multiplier"],
+      "A 2x cashout lands about 48.5% of the time and a 10x about 9.7%. Higher targets do not pay better - they pay less often. Here is what each one actually costs you in waiting and turnover.",
+    keywords: ["aviator multiplier", "aviator odds", "crash multiplier", "aviator 2x probability"],
+    datePublished: "2026-07-07",
+    dateModified: "2026-12-21",
   },
   {
     slug: "aviator-signals-explained",
