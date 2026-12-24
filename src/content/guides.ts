@@ -530,14 +530,16 @@ export const guides: GuideSummary[] = [
   },
   {
     slug: "aviator-betting-systems-tested",
-    title: "Aviator Betting Systems Tested: Why Martingale and Fibonacci Can't Win",
+    title: "Aviator Betting Systems: Why Martingale and Fibonacci Can't Win",
     description:
-      "Every Aviator betting system fails the 3% house edge. We tested Martingale, Fibonacci, D'Alembert, Labouchere, and 1-3-2-6 with the real math, the bet-limit ceiling that breaks them, and what actually works instead.",
+      "Every Aviator betting system fails the 3% house edge. Work through the real Martingale, Fibonacci, D'Alembert and Labouchere arithmetic, the stake ceiling that breaks them, and what controls losses instead.",
     category: "strategy",
     readingTime: "11 min",
     excerpt:
-      "Martingale, Fibonacci, D'Alembert, and the rest cannot beat Aviator's 3% house edge. Here is the math that proves it, the casino bet limit that physically breaks Martingale after seven rounds, and the flat-betting approach that actually controls losses.",
+      "Martingale, Fibonacci, D'Alembert and the rest cannot beat Aviator's 3% house edge. Here is the arithmetic that shows why, the operator stake ceiling that ends a doubling sequence, and the flat-betting approach that controls losses instead.",
     keywords: ["aviator martingale", "aviator betting system", "aviator fibonacci strategy", "aviator dalembert", "aviator betting strategy"],
+    datePublished: "2026-07-27",
+    dateModified: "2026-12-24",
   },
   {
     slug: "aviator-vs-slots",
