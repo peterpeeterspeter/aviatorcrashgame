@@ -313,12 +313,14 @@ export const guides: GuideSummary[] = [
     slug: "aviator-multiplier-guide",
     title: "Aviator Multipliers Explained: Your Odds at Every Level",
     description:
-      "What are the actual odds of hitting 2x, 5x, 10x, or 100x in Aviator? We break down the multiplier distribution and show you the math behind the game.",
+      "Aviator multiplier odds from the published 97% RTP: 2x is 48.5%, 10x is 9.7%, 100x about 1 in 103. See every target, the wait for a hit and why all targets share a 3% edge.",
     category: "strategy",
-    readingTime: "6 min",
+    readingTime: "8 min",
     excerpt:
-      "The chance of hitting 2x in Aviator is about 49%. For 10x, it drops to under 5%. Understanding these probabilities is the foundation of any sound strategy.",
-    keywords: ["aviator multiplier", "aviator odds", "crash multiplier"],
+      "A 2x cashout lands about 48.5% of the time and a 10x about 9.7%. Higher targets do not pay better - they pay less often. Here is what each one actually costs you in waiting and turnover.",
+    keywords: ["aviator multiplier", "aviator odds", "crash multiplier", "aviator 2x probability"],
+    datePublished: "2026-07-07",
+    dateModified: "2026-12-21",
   },
   {
     slug: "aviator-signals-explained",
@@ -530,14 +532,16 @@ export const guides: GuideSummary[] = [
   },
   {
     slug: "aviator-betting-systems-tested",
-    title: "Aviator Betting Systems Tested: Why Martingale and Fibonacci Can't Win",
+    title: "Aviator Betting Systems: Why Martingale and Fibonacci Can't Win",
     description:
-      "Every Aviator betting system fails the 3% house edge. We tested Martingale, Fibonacci, D'Alembert, Labouchere, and 1-3-2-6 with the real math, the bet-limit ceiling that breaks them, and what actually works instead.",
+      "Every Aviator betting system fails the 3% house edge. Work through the real Martingale, Fibonacci, D'Alembert and Labouchere arithmetic, the stake ceiling that breaks them, and what controls losses instead.",
     category: "strategy",
     readingTime: "11 min",
     excerpt:
-      "Martingale, Fibonacci, D'Alembert, and the rest cannot beat Aviator's 3% house edge. Here is the math that proves it, the casino bet limit that physically breaks Martingale after seven rounds, and the flat-betting approach that actually controls losses.",
+      "Martingale, Fibonacci, D'Alembert and the rest cannot beat Aviator's 3% house edge. Here is the arithmetic that shows why, the operator stake ceiling that ends a doubling sequence, and the flat-betting approach that controls losses instead.",
     keywords: ["aviator martingale", "aviator betting system", "aviator fibonacci strategy", "aviator dalembert", "aviator betting strategy"],
+    datePublished: "2026-07-27",
+    dateModified: "2026-12-24",
   },
   {
     slug: "aviator-vs-slots",

@@ -1,57 +1,109 @@
 export const guideContent = {
   sections: [
     {
-      heading: "How Aviator Multipliers Are Generated",
+      heading: "The short answer",
       paragraphs: [
-        "Every Aviator round produces a single crash multiplier, and that multiplier is drawn from a fixed probability distribution that is baked into the game's design. The distribution is not a secret: it is implied by the published 97 percent return to player, and it can be derived from the way the provably fair hash output is converted into a crash point. Once you understand the shape of this distribution, you can read off the exact probability of any multiplier you care about and reason clearly about the trade-offs between different cashout targets.",
-        "The simplest mental model is this: the probability that a round reaches a given multiplier M is approximately 0.97 divided by M. This comes straight from the definition of RTP, which says that the average payout across all rounds equals 97 percent of the money wagered. If you always cashed out at exactly multiplier M, your expected return would be M times the probability of reaching M, and setting that equal to 0.97 gives probability equals 0.97 over M. We will use this formula throughout the guide and show that it matches the published and observed crash data closely.",
+        "Every cashout target in Aviator has the same long-run house edge, about 3%. The published 97% return to player means that if you always cash out at multiplier M, the chance a round reaches M is about 0.97 divided by M. At 2x that is 48.5%. At 10x it is 9.7%. At 100x it is about one round in a hundred.",
+        "The number that actually changes with your target is how long you wait and how much you put through the game before you get paid. That is where the practical difference between a 2x and a 100x target lives, and it is what this page works through.",
       ],
     },
     {
-      heading: "Exact Odds at Every Multiplier Level",
+      heading: "Where the 0.97 divided by M rule comes from",
       paragraphs: [
-        "Using the probability equals 0.97 over M relationship, here are the approximate chances of a round reaching each common cashout target. For 1.5x, the probability is about 64.7 percent, meaning roughly two out of every three rounds will let you cash out at 1.5x or higher. For 2x it is about 48.5 percent, so just under half of all rounds. For 3x it is about 32.3 percent, or roughly one in three. For 5x it falls to about 19.4 percent, or roughly one in five rounds.",
-        "As the target climbs, the odds drop fast. For 10x, the probability is about 9.7 percent, or slightly less than one round in ten. For 50x it is about 1.94 percent, roughly one round in fifty. For 100x it is about 0.97 percent, or one round in a hundred. For an ambitious 500x target, the probability is about 0.19 percent, or one round in five hundred, and for 1000x it is about 0.097 percent, or one round in a thousand. These numbers match the empirical data from thousands of real rounds within normal sampling noise, which is strong evidence that the game behaves exactly as the RTP implies.",
-        "Notice how steeply the curve falls. Doubling your target from 2x to 4x more than halves your hit rate, and the same is true at every level. This steep falloff is the mathematical reason why high-multiplier strategies feel exciting but perform terribly in practice: the rare wins are large, but they are so rare that the long stretches of total losses between them grind down your bankroll faster than most players expect.",
+        "Return to player is a long-run average: across a very large number of rounds, the game pays back 97 units for every 100 staked. If you always cashed out at exactly M, you would collect M times your stake with probability p and nothing the rest of the time. Your average return per unit staked is therefore M times p. Setting that equal to 0.97 gives p = 0.97 / M.",
+        "That is a model derived from one published figure, not a recording of any operator's rounds. <a href=\"https://spribe.co/games/aviator\" target=\"_blank\" rel=\"noopener noreferrer\">SPRIBE advertises 97% for Aviator</a>, and operators that host the games repeat the family figure: <a href=\"https://7bitcasino.com/spribe\" target=\"_blank\" rel=\"noopener noreferrer\">7Bit's SPRIBE collection page</a> states that \"Spribe games return around 97% of wagers on average\" (checked 20 December 2026). That is a provider-family statement, not a per-title measurement, so treat 97% as the advertised input to the model rather than a figure anyone verified round by round. If a casino publishes a different RTP for the version it runs, the probabilities shift with it.",
+        "One consequence worth naming: the curve puts about 3% of rounds at an immediate 1.00x crash, because 0.97 / 1.00 leaves 3% that never reach even 1.00x. That follows from the same input rather than from watching a lobby, and it is the reason instant crashes feel far more common than a tidy ladder of multipliers suggests.",
       ],
     },
     {
-      heading: "Expected Value and Why Every Target Has the Same Edge",
+      heading: "Your odds at every common cashout target",
       paragraphs: [
-        "Expected value is the average amount you would win or lose per round if you played the same way forever. For a cashout at multiplier M, the expected value per unit wagered is the payout (M) times the probability of hitting it (0.97 over M), minus the probability of losing (1 minus 0.97 over M) times your stake of 1. Working through the algebra, this simplifies to negative 0.03, or a loss of 0.03 units per unit wagered, no matter what M you choose.",
-        "This is a profound and often misunderstood result. It means that from a pure expected-value standpoint, every cashout target is identical. A player auto-cashing at 1.5x and a player auto-cashing at 100x both face the same 3 percent house edge per unit wagered over the long run. The difference between them is not in expected value but in variance: the low-target player experiences many small wins and small losses, while the high-target player experiences long strings of total losses punctuated by rare large payouts. Same expected return, vastly different ride.",
-        "The practical implication is that choosing a cashout target is not about finding a multiplier with better odds. It is about choosing the variance profile you can psychologically and financially tolerate. If you have a small bankroll and limited patience for losing streaks, low targets are safer. If you have a larger bankroll and enjoy the lottery-ticket dynamic of rare big wins, higher targets are viable, as long as you size your bets so the inevitable dry spells do not bust you first.",
+        "The table applies 0.97 / M across the targets players actually use. \"One in\" is the reciprocal, so it describes the long-run frequency of a round reaching that target or higher. Treat it as a rate, not a schedule: it says nothing about when the next one arrives.",
+        "<div style=\"overflow-x:auto\" tabindex=\"0\" role=\"region\" aria-label=\"Aviator cashout target probabilities\"><p>Scroll horizontally on a narrow screen.</p><table style=\"min-width:560px;width:100%;border-collapse:collapse\"><caption>Aviator round reaching at least M, model from 97% RTP</caption><thead><tr><th scope=\"col\">Cashout target</th><th scope=\"col\">Chance a round reaches it</th><th scope=\"col\">Roughly 1 round in</th><th scope=\"col\">Expected rounds to the first hit</th></tr></thead><tbody><tr><td>1.5x</td><td>64.7%</td><td>2</td><td>1.5</td></tr><tr><td>2x</td><td>48.5%</td><td>2</td><td>2.1</td></tr><tr><td>3x</td><td>32.3%</td><td>3</td><td>3.1</td></tr><tr><td>5x</td><td>19.4%</td><td>5</td><td>5.2</td></tr><tr><td>10x</td><td>9.7%</td><td>10</td><td>10.3</td></tr><tr><td>20x</td><td>4.85%</td><td>21</td><td>20.6</td></tr><tr><td>50x</td><td>1.94%</td><td>52</td><td>51.5</td></tr><tr><td>100x</td><td>0.97%</td><td>103</td><td>103.1</td></tr></tbody></table></div>",
+        "The relationship is exactly proportional, so doubling the target halves the chance: 10x is 9.7%, 20x is 4.85%, 50x is 1.94%. That is the whole reason high targets are rare rather than merely generous, and it is why the ladder gets steep faster than most players expect.",
       ],
     },
     {
-      heading: "Why High-Multiplier Strategies Lose Faster in Practice",
+      heading: "Why every target still has the same 3% edge",
       paragraphs: [
-        "If every target has the same expected value, why do we say high-multiplier strategies tend to lose faster in practice? The answer is bankroll friction, which is the gap between mathematical expectation and what actually happens to a finite bankroll over a finite session. A player targeting 100x loses their full stake on roughly 99 out of every 100 rounds. To survive the typical gap between wins, which can easily stretch to several hundred rounds, they need either a very large bankroll or very small bets relative to it.",
-        "Most players do not have either. They target high multipliers with bets sized for low-multiplier play, and the result is that they bust out during a normal-length dry spell before the rare big win ever arrives. The expected value calculation assumes you can keep playing indefinitely through the downswings, but a finite bankroll cannot. Once you are broke, you stop playing, and the theoretical long-run average never gets a chance to assert itself. This is why high-multiplier strategies feel worse than their expected value suggests: they require a financial cushion that most players do not bring to the table.",
-        "The lesson is not that high targets are forbidden. It is that the choice of target must be matched to the choice of bet size. If you want to chase 50x or 100x multipliers, your per-round bet should be tiny relative to your bankroll, small enough that a run of 200 or 300 losing rounds is survivable. If you cannot afford to bet that small, you cannot afford to chase high multipliers, and a lower target will give you a longer, less stressful session for the same money.",
+        "Expected value is the average result per round if you played the same way forever. At target M you win (M minus 1) times your stake with probability 0.97 / M and lose one stake otherwise. Working it through: 0.485 x 1 - 0.515 x 1 = -0.03 at 2x, and 0.0097 x 99 - 0.9903 x 1 = -0.03 at 100x. The answer is identical at every rung.",
+        "This is the part most multiplier guides get wrong in spirit even when they get it right in arithmetic. A 2x target is not \"safer\" in expected-value terms and a 100x target is not \"better\". They cost the same 3% per unit staked. What changes is the shape of the ride: at 2x your results cluster tightly around a small loss, and at 100x you lose one stake on roughly 99 of every 100 rounds and occasionally collect a large one.",
+        "The standard deviation of a single round makes that concrete. Staking one unit, a 2x target has a standard deviation of about 1.0 unit; a 10x target about 3.0; a 100x target about 9.8. Same mean, wildly different spread.",
+      ],
+    },
+    {
+      heading: "How long you wait for the first hit",
+      paragraphs: [
+        "Hit rate and waiting time are the same fact stated two ways, but waiting time is the one that affects your session. Because rounds are independent, the number of rounds until the next hit follows a geometric distribution. The average wait is 1 / p rounds, but the average is pulled up by long tails, so the median is the more honest description of a typical wait.",
+        "At 10x the average wait is about 10 rounds and the median about 7. At 100x the average is about 103 rounds and the median about 71, with a 90th-percentile wait of roughly 236 rounds. One session in ten targeting 100x waits longer than that before its first hit.",
+        "This is why \"I have waited 80 rounds, it must be close\" is not reasoning. The distribution has no memory. A wait of 80 rounds is entirely ordinary at 100x, and the next round is still 0.97%.",
+      ],
+    },
+    {
+      heading: "What a high target costs you in turnover",
+      paragraphs: [
+        "The cost of chasing a target is not the target itself, it is the stake you put through the game while waiting. Expected turnover before the first hit is 1 / p rounds, so at 10x you will typically stake about 10 times your bet size waiting, and at 100x about 103 times.",
+        "At a 3% edge, that turnover carries a matching expected cost. At a one-unit stake, chasing 10x costs about 0.31 units of expected loss before the first hit; chasing 100x costs about 3.09 units. If your bet size is $1, that is roughly $3 of expected loss waiting for a 100x that pays $100.",
+        "This reframes the real decision. A 100x target is not unaffordable because the payout is small. It is unaffordable when your bankroll cannot absorb about 100 stakes of ordinary waiting, which is exactly what a high-target player who sizes bets for low-target play runs into.",
+        "<div style=\"overflow-x:auto\"><table><caption>Expected turnover and cost before the first hit, one-unit stake, model</caption><thead><tr><th scope=\"col\">Target</th><th scope=\"col\">Rounds waited (average)</th><th scope=\"col\">Turnover before first hit</th><th scope=\"col\">Expected cost at 3%</th></tr></thead><tbody><tr><td>2x</td><td>2.1</td><td>2.06 units</td><td>0.06 units</td></tr><tr><td>5x</td><td>5.2</td><td>5.15 units</td><td>0.15 units</td></tr><tr><td>10x</td><td>10.3</td><td>10.31 units</td><td>0.31 units</td></tr><tr><td>50x</td><td>51.5</td><td>51.55 units</td><td>1.55 units</td></tr><tr><td>100x</td><td>103.1</td><td>103.09 units</td><td>3.09 units</td></tr></tbody></table></div>",
+        "These are expectations, not guarantees. Half of all 100x hunts finish before 71 rounds, and 10% run past 236. Budget for the tail, not the average.",
+      ],
+    },
+    {
+      heading: "Streaks: what is normal and what is not a signal",
+      paragraphs: [
+        "Because rounds are independent, a run of k misses at your target happens with probability (1 - p)^k. At 2x, the miss probability is 0.515, so four misses in a row occur about 7% of the time and ten in a row about 0.13%. At 10x the miss probability is 0.903, so ten misses in a row are ordinary at about 36%, and even 30 in a row happens about 4.7% of the time.",
+        "Streaks are not evidence of a rigged game and they are not evidence that a hit is due. Both readings project a memory onto a process that does not have one. What streaks do change is your bankroll path, and that is real even when the underlying odds are not.",
+        "The honest use of this is sizing, not prediction. If you cannot survive the 90th-percentile wait at your chosen target, the target is too high for your stake, regardless of how the last twenty rounds looked.",
+      ],
+    },
+    {
+      heading: "Choosing a target you can actually fund",
+      paragraphs: [
+        "Start from the loss you are willing to accept in a session, not from the multiplier you want to see. The expected cost of a session is 3% of total turnover, and turnover is stake times rounds. Halving either the stake or the number of rounds halves the expected cost.",
+        "Then check the wait. If you target 10x, plan for at least 23 rounds of misses (the 90th percentile) without it changing your decisions. If you target 100x, plan for about 236. A useful rule of thumb is one fiftieth of your session budget per round, which keeps a long dry spell survivable; our <a href=\"/guides/aviator-bankroll-management\">bankroll management guide</a> takes that further, and the <a href=\"/guides/aviator-bankroll-how-long-will-it-last\">simulation of a $100 bankroll</a> shows how quickly a $10 stake empties it.",
+        "Auto Cashout exists so the decision does not have to be made under pressure in the moment. Whether a specific operator implements it the way you expect is a separate question — our <a href=\"/guides/aviator-auto-cashout-guide\">auto-cashout guide</a> covers the settings to check.",
+      ],
+    },
+    {
+      heading: "What this model does not tell you",
+      paragraphs: [
+        "The 0.97 / M curve is a consequence of one published number. It is not a measurement of any casino's rounds, and we have not recorded thousands of real rounds to check it. Other pages present these numbers as if they had been checked against real rounds. Ours have not been, and the curve does not depend on that check: it follows from the RTP alone.",
+        "It also says nothing about a payout cap, a maximum stake or a withdrawal limit, which are operator rules rather than game mathematics. Those are separate documents and separate questions; our <a href=\"/aviator-max-win\">max win and payout limit guide</a> explains how to read them.",
+        "And it says nothing about whether a multiplier can be predicted. It cannot. If you want the reasoning for that, the <a href=\"/guides/aviator-predictor-apps-truth\">predictor app guide</a> covers the claim directly, and the <a href=\"/guides/aviator-provably-fair\">provably fair guide</a> explains how rounds can be verified after the fact without being foreseen.",
       ],
     },
   ],
   faqs: [
     {
-      question: "What are the exact odds of hitting 2x in Aviator?",
+      question: "What is the chance of reaching 2x in Aviator?",
       answer:
-        "Approximately 48.5 percent, or just under one round in two. This follows directly from the 97 percent RTP using the formula probability equals 0.97 divided by the multiplier, and it matches observed data from thousands of real rounds.",
+        "About 48.5%, or just under one round in two. It comes from the published 97% RTP using p = 0.97 / M. That is a model, not a measurement of any operator's rounds.",
     },
     {
-      question: "What are the odds of hitting 10x or 100x?",
+      question: "What are the odds of 10x or 100x?",
       answer:
-        "About 9.7 percent for 10x, or roughly one round in ten, and about 0.97 percent for 100x, or roughly one round in a hundred. The probability drops steeply as the target rises, roughly halving each time you double the multiplier.",
+        "About 9.7% for 10x, roughly one round in ten, and about 0.97% for 100x, roughly one round in a hundred. Because the chance is 0.97 / M, doubling the target exactly halves it: 20x is 4.85% and 50x is 1.94%.",
     },
     {
-      question: "Does a higher cashout target give better expected value?",
+      question: "Does a higher cashout target pay better?",
       answer:
-        "No. Because of how the probability distribution is tied to the 97 percent RTP, every cashout target has the same expected value of negative 3 percent per unit wagered. Higher targets simply have higher variance, with rarer but larger wins.",
+        "No. Every target carries the same 3% house edge per unit staked. A higher target pays less often and much more when it does. What changes is variance and how long you fund the wait, not the expected return.",
     },
     {
-      question: "Why do high-multiplier strategies lose money faster in practice?",
+      question: "How long should I expect to wait for a 100x?",
       answer:
-        "Because they produce long strings of total losses between rare wins, which requires either a very large bankroll or very small bets to survive. Most players bet too large for high targets and bust out during a normal dry spell before the rare big win arrives.",
+        "In the model, about 103 rounds on average and 71 at the median, with one hunt in ten running past roughly 236 rounds. Waiting 80 rounds without a hit is normal, not a signal that one is due.",
+    },
+    {
+      question: "Is a 2x more likely after several misses?",
+      answer:
+        "No. Rounds are independent and the probability stays about 48.5% on every round regardless of what happened before. Four misses in a row happen about 7% of the time and ten about 0.13%.",
+    },
+    {
+      question: "Can I hit a high multiplier with a small bankroll?",
+      answer:
+        "You can, but the maths makes it expensive to wait. Chasing 100x at a one-unit stake carries about 3.09 units of expected loss before the first hit, and one hunt in ten takes more than 236 rounds. Size the stake so the dry spell is survivable.",
     },
   ],
 };
