@@ -196,9 +196,9 @@ export function GET() {
       },
       {
         title: "Aviator Patterns: What the Data Shows",
-        url: "https://crashgame.com/guides/aviator-patterns-explained",
+        url: "https://www.aviatorcrashgame.com/guides/aviator-patterns-explained",
         summary:
-          "Analysis of 10,000 Aviator rounds confirms: no exploitable patterns exist. Each round is independent.",
+          "No exploitable pattern exists in Aviator results. The published 97% RTP fixes the crash distribution, and streaks of misses are its expected output.",
       },
       {
         title: "Provably Fair: How to Verify Every Round",

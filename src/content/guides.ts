@@ -302,12 +302,14 @@ export const guides: GuideSummary[] = [
     slug: "aviator-patterns-explained",
     title: "Aviator Patterns: What the Data Actually Shows",
     description:
-      "Players spend hours looking for patterns in Aviator results. We analyzed 10,000 rounds of crash data to see if any pattern holds up to scrutiny.",
+      "Aviator has no exploitable result pattern. How the published 97% RTP fixes the crash distribution, why streaks prove nothing, and how big a real test must be.",
     category: "strategy",
-    readingTime: "9 min",
+    readingTime: "11 min",
     excerpt:
-      "After analyzing thousands of Aviator rounds, the data is clear: there are no exploitable patterns. Each round is independent. But understanding the distribution of crash points can help you set realistic cashout targets.",
+      "There is no usable pattern in Aviator results, and the published RTP is enough to show why. What the crash distribution really looks like, why due rounds never arrive, and how many rounds a genuine test would need.",
     keywords: ["aviator patterns", "aviator results", "crash game data"],
+    datePublished: "2026-07-09",
+    dateModified: "2026-12-26",
   },
   {
     slug: "aviator-multiplier-guide",
