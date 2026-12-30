@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { breadcrumbSchema, constructMetadata, faqSchema } from "@/lib/seo";
 
-const title = "Aviator Max Win: Multipliers and Payout Limits";
+const title = "Aviator Max Win: Multipliers, Odds & Payout Limits";
 const description =
-  "Calculate Aviator's gross payout and net profit, and check whether the operator's limit applies to one bet or a whole day.";
+  "Calculate Aviator's gross payout and net profit, see how rarely 100x occurs at the published 97% RTP, and check whether the operator's limit applies to one bet or a whole day.";
 const path = "/aviator-max-win";
 
 export const metadata: Metadata = constructMetadata({ title, description, path });
@@ -24,6 +24,16 @@ const faqs = [
     question: "Does a $1 cash-out at 100x mean $100 in profit?",
     answer:
       "No. Before any applicable limits, a successful $1 cash-out at 100x returns $100 in total, including the stake. The profit is $99. This is an arithmetic example, not a verified ceiling or a prediction.",
+  },
+  {
+    question: "How often does Aviator reach 100x?",
+    answer:
+      "Rarely. At the published 97% RTP, the probability that a round reaches a given multiplier is roughly RTP divided by that multiplier, so 100x works out to about 0.97% — around 1 round in 103. The same arithmetic gives about 9.7% for 10x and 48.5% for 2x. These are derived from the RTP, not observed counts from a specific operator, so treat them as approximate.",
+  },
+  {
+    question: "Why can an operator offer such high multipliers?",
+    answer:
+      "Because they are rare, and because the 3% house edge applies to every stake regardless of the multiplier. A round reaching 100x pays a lot, but only about 0.97% of rounds get there, so the expected return stays at the RTP. The size of a maximum multiplier tells you nothing about how often it occurs.",
   },
   {
     question: "Is a daily maximum the most one Aviator bet can pay?",
@@ -69,6 +79,41 @@ export default function AviatorMaxWinPage() {
               A successful cash-out at 100x on a $1 bet gives a gross return of $100 and a net profit of $99, before any applicable limits. If you miss the cash-out, the return is $0 and the loss is $1. The example does not establish how often 100x occurs or the highest multiplier in the game.
             </p>
           </div>
+        </section>
+
+        <section aria-labelledby="odds" className="space-y-4">
+          <h2 id="odds" className="text-2xl font-bold tracking-tight">How rare is a max win?</h2>
+          <p className="leading-relaxed text-muted-foreground">
+            Aviator&apos;s published RTP is 97%, which leaves a 3% house edge. From that figure you can estimate how often a round reaches a given multiplier: the probability is roughly the RTP divided by the multiplier. This is arithmetic derived from the RTP, not a count of rounds at any particular operator.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full border-collapse text-left text-sm">
+              <caption className="mb-2 text-left font-medium">Approximate chance of reaching each multiplier at 97% RTP</caption>
+              <thead>
+                <tr>
+                  <th scope="col" className="border-b border-border p-2">Multiplier</th>
+                  <th scope="col" className="border-b border-border p-2">Rough chance of reaching it</th>
+                  <th scope="col" className="border-b border-border p-2">About 1 round in</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["2x", "48.5%", "2"],
+                  ["10x", "9.7%", "10"],
+                  ["100x", "0.97%", "103"],
+                ].map(([mult, chance, oneIn]) => (
+                  <tr key={mult}>
+                    <th scope="row" className="border-b border-border p-2 font-normal">{mult}</th>
+                    <td className="border-b border-border p-2">{chance}</td>
+                    <td className="border-b border-border p-2">{oneIn}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="leading-relaxed text-muted-foreground">
+            This is why a large maximum multiplier is not evidence of frequent large wins. Roughly 99 rounds out of 100 never reach 100x, and those are the rounds where a stake is lost. The 3% house edge applies to every stake, at every multiplier, so a rare jackpot does not shift the expected return.
+          </p>
         </section>
 
         <section aria-labelledby="limits" className="space-y-4">

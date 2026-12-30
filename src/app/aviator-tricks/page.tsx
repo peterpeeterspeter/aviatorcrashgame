@@ -3,15 +3,15 @@ import { breadcrumbSchema, constructMetadata, faqSchema } from "@/lib/seo";
 
 const path = "/aviator-tricks";
 const title = "Aviator Tricks: Does a 1.5x Cashout Cover Two Bets?";
-const dateModified = "2026-12-17";
+const dateModified = "2026-12-30";
 export const metadata = constructMetadata({
   title,
-  description: "See what a 1.5x cashout returns on two equal Aviator bets, when one winning bet breaks even for the round, and why the second panel is not a second chance at a different flight.",
+  description: "See what a 1.5x cashout returns on two equal Aviator bets, how often 1.5x and 2x are actually reached at 97% RTP, and why the second panel is not a second chance at a different flight.",
   path, dateModified,
 });
 const faqs = [
-  { question: "Is 2x the best cashout target?", answer: "No. In the two-equal-bet example, 2x is the break-even point if only one bet pays. That calculation says nothing about how often a flight reaches 2x. It is not a recommended target." },
-  { question: "What if I cash out both bets at 1.5x?", answer: "If both $1 bets actually settle at 1.5x, each returns $1.50. Together they return $3 on $2 staked, a $1 profit. Selecting 1.5x on both panels is not the same as receiving those payouts." },
+  { question: "Is 2x the best cashout target?", answer: "No. In the two-equal-bet example, 2x is the break-even point if only one bet pays. That calculation says nothing about how often a flight reaches 2x. At 97% RTP, a 2x target is reached in roughly 48.5% of rounds, so it is missed slightly more often than it is hit. It is not a recommended target." },
+  { question: "What if I cash out both bets at 1.5x?", answer: "If both $1 bets actually settle at 1.5x, each returns $1.50. Together they return $3 on $2 staked, a $1 profit. Selecting 1.5x on both panels is not the same as receiving those payouts. At 97% RTP a 1.5x target is reached in roughly 64.7% of rounds." },
   { question: "Does splitting $2 into two $1 bets change the result?", answer: "Not if both settle at the same multiplier: two $1 bets paid at 1.5x return the same $3 as one $2 bet paid at 1.5x. Splitting lets you settle at different points on the same flight. Adding a second $1 bet to an existing $1 stake, by contrast, doubles the money at risk." },
 ];
 const rows = [
@@ -46,6 +46,17 @@ export default function AviatorTricksPage() {
           <tbody>{rows.map(([outcome, returned, net]) => <tr key={outcome}><th scope="row" className="border-b border-border p-2 font-normal">{outcome}</th><td className="border-b border-border p-2">{returned}</td><td className="border-b border-border p-2">{net}</td></tr>)}</tbody>
         </table>
         <p>The 2x break-even figure depends on <strong>equal stakes</strong>. Change the amounts and the shortcut breaks. If you stake $1 on one panel and $2 on the other, a 2x payout on the $1 bet returns $2. If the $2 bet loses, you are still $1 short of the $3 you staked. These examples describe completed bets, not the odds of getting any of those results.</p>
+      </section>
+      <section className="mt-10">
+        <h2 className={heading}>How often does a cashout target get reached?</h2>
+        <p>A break-even multiplier and a probability are two different numbers, and the second is the one that decides whether a target is worth setting. Aviator&apos;s published RTP is 97%, and from that you can estimate how often a round reaches a given multiplier: roughly the RTP divided by the multiplier.</p>
+        <table className="my-5 w-full table-fixed border-collapse text-left text-sm sm:text-base">
+          <caption className="mb-2 text-left font-medium">Approximate chance of reaching a target at 97% RTP</caption>
+          <thead><tr><th scope="col" className="w-1/3 border-b border-border p-2">Target</th><th scope="col" className="border-b border-border p-2">Rough chance</th><th scope="col" className="border-b border-border p-2">Misses in 100 rounds</th></tr></thead>
+          <tbody>{[["1.5x", "64.7%", "35"], ["2x", "48.5%", "52"], ["10x", "9.7%", "90"]].map(([t, c, m]) => <tr key={t}><th scope="row" className="border-b border-border p-2 font-normal">{t}</th><td className="border-b border-border p-2">{c}</td><td className="border-b border-border p-2">{m}</td></tr>)}</tbody>
+        </table>
+        <p>Set those against the break-even arithmetic above. Holding a 2x target to break even on two equal bets requires the second bet to be settled only after the first pays, which the rules do not allow you to arrange. That is why a break-even figure taken from one settlement pattern does not survive a different one. The 3% house edge applies to every stake in either case.</p>
+        <p className="mt-3">These probabilities are derived from the RTP rather than counted from a specific operator&apos;s rounds, so treat them as approximate. They describe how often a target is reached, not what your next round will do.</p>
       </section>
       <section className="mt-10">
         <h2 className={heading}>A cashout setting is not a payout</h2>
