@@ -510,13 +510,14 @@ export const guides: GuideSummary[] = [
   },
   {
     slug: "aviator-netherlands-belgium-guide",
-    title: "Aviator in the Netherlands & Belgium: Where You Can Actually Play (2026)",
+    title: "Aviator in the Netherlands & Belgium: Licence and Tax Checks",
     description:
-      "The only Dutch Aviator guide covering both KSA-licensed casinos and the crypto casino path. Honest legal status, the 37.80% kansspelbelasting, iDEAL vs crypto payments, and where each option fits.",
+      "Check local casino licences and SPRIBE Aviator availability separately, and understand the Dutch online gambling tax test.",
     category: "casinos",
-    readingTime: "11 min",
-    excerpt:
-      "Every Dutch Aviator guide covers only the licensed casinos. This one covers both paths, including the gambling tax nobody mentions, the Belgian Gaming Commission rules, and which crypto casinos actually work for NL and BE players.",
+    readingTime: "3 min",
+    datePublished: "2026-07-26",
+    dateModified: "2027-01-02",
+    excerpt: "How to check the operator and the game in each country, and why Dutch online gambling tax looks at calendar-month results.",
     keywords: ["aviator netherlands", "aviator belgium", "aviator nederland", "aviator legaal", "kansspelbelasting aviator", "aviator iDEAL"],
   },
   {

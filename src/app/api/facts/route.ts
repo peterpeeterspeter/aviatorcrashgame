@@ -300,10 +300,10 @@ export function GET() {
           "Public-document review: compares noncash demo credits, SPRIBE Free Bets and Rain Promo, slot spins, platform tokens and bonus cash. Developer promotion tools do not establish a current operator entitlement; no active Aviator-specific cashable no-deposit offer was verified. BetFury is one conditional catalog example, not a verified bonus recommendation: FUNFURY is documented for Originals, and the reviewed welcome pack requires separate deposits. Named Aviator bonus permission and contribution remain unknown. Operator terms restrict NL, BE, UK and US among other countries; unlisted countries are not certified eligible. No accounts, gameplay, rewards, deposits, KYC or withdrawals tested.",
       },
       {
-        title: "Aviator in the Netherlands & Belgium: Where You Can Actually Play (2026)",
+        title: "Aviator in the Netherlands & Belgium: Licence and Tax Checks",
         url: "https://www.aviatorcrashgame.com/guides/aviator-netherlands-belgium-guide",
         summary:
-          "Two legal paths for Dutch and Belgian players: KSA-licensed and Belgian Gaming Commission casinos (full consumer protection, operator pays tax, iDEAL/Bancontact deposits) vs Curacao/MGA crypto casinos (faster withdrawals, crypto deposits, but no local license and the player owes 37.80% kansspelbelasting from Jan 2026 with no 449 euro internet threshold). The KSA targets operators not players.",
+          "Verify the exact website in the local licence register and SPRIBE Aviator separately in the local lobby. Dutch tax guidance for online providers without a Dutch licence compares wins with stakes over a calendar month, not withdrawals. No real-money destination was verified for either market.",
       },
       {
         title: "Aviator demo vs real money: differences, odds and choice",
